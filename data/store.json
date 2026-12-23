@@ -39,7 +39,7 @@
       "priority": 1,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "HTTP 404"
     },
     {
       "id": "tzggzy",
@@ -91,7 +91,7 @@
       "priority": 2,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "HTTP 404"
     },
     {
       "id": "njggzy",
@@ -195,7 +195,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "HTTP 403"
+      "lastError": "fetch failed"
     },
     {
       "id": "sdggzy",
@@ -246,9 +246,9 @@
       "searchUrl": "https://ggzyfw.beijing.gov.cn/",
       "focus": "北京市工程建设、政府采购交易信息",
       "priority": 3,
-      "status": "degraded",
-      "lastCount": 0,
-      "lastError": "fetch failed"
+      "status": "ok",
+      "lastCount": 12,
+      "lastError": null
     },
     {
       "id": "pv_天津",
@@ -276,7 +276,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "This operation was aborted"
     },
     {
       "id": "pv_山西",
@@ -304,7 +304,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "This operation was aborted"
+      "lastError": "fetch failed"
     },
     {
       "id": "pv_辽宁",
@@ -318,7 +318,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "This operation was aborted"
+      "lastError": "fetch failed"
     },
     {
       "id": "pv_吉林",
@@ -332,7 +332,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "This operation was aborted"
+      "lastError": "fetch failed"
     },
     {
       "id": "pv_黑龙江",
@@ -587,7 +587,5051 @@
   ],
   "tenders": [
     {
-      "id": "live_1798000820834_599",
+      "id": "wh_1050345",
+      "title": "武汉国家航天产业基地星航路新建工程工程总承包 EPC（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050345.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉国家航天产业基地星航路新建工程工程总承包 EPC（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050344",
+      "title": "涨渡湖街区提质增效与基础设施完善工程工程总承包（EPC）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050344.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。涨渡湖街区提质增效与基础设施完善工程工程总承包（EPC）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050343",
+      "title": "关于“武汉市中心医院后湖院区扩建项目（心血管病、老年医疗中心）弱电工程（评定分离）”延期的公告（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "智能化",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050343.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉市中心医院后湖院区扩建项目（心血管病、老年医疗中心）弱电工程（评定分离）”延期的公告（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050341",
+      "title": "沙湖南路（兴国南路-公共通道）道路排水工程施工（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050341.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。沙湖南路（兴国南路-公共通道）道路排水工程施工（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050342",
+      "title": "沙湖南路（兴国南路-公共通道）道路排水工程施工（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050342.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。沙湖南路（兴国南路-公共通道）道路排水工程施工（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050339",
+      "title": "2026年公路小区供电改造项目设计施工总承包（EPC）（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050339.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。2026年公路小区供电改造项目设计施工总承包（EPC）（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050340",
+      "title": "江岸区汉口历史风貌区老旧小区地下管网综合提升工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "江岸区",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050340.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。江岸区汉口历史风貌区老旧小区地下管网综合提升工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050338",
+      "title": "武汉盘龙投资数智商贸物流产业园项目场地平整及管线迁改工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050338.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉盘龙投资数智商贸物流产业园项目场地平整及管线迁改工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050307",
+      "title": "硚口区汉西古田片隐患排水管网改造项目监理（评定分离）（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "硚口区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgy/1050307.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。硚口区汉西古田片隐患排水管网改造项目监理（评定分离）（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050294",
+      "title": "硚口区黄孝河上游片及黄家大湾闸片区排水管网改造工程监理（评定分离）（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "硚口区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgy/1050294.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。硚口区黄孝河上游片及黄家大湾闸片区排水管网改造工程监理（评定分离）（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050297",
+      "title": "硚口区二次供水设施改造工程工程总承包（EPC）（评定分离）（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "硚口区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgy/1050297.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。硚口区二次供水设施改造工程工程总承包（EPC）（评定分离）（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050298",
+      "title": "硚口区二次供水设施改造工程监理（评定分离）（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "硚口区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgy/1050298.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。硚口区二次供水设施改造工程监理（评定分离）（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050300",
+      "title": "硚口区崇仁及汉正街片区排水管网建设工程监理（评定分离）（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "硚口区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgy/1050300.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。硚口区崇仁及汉正街片区排水管网建设工程监理（评定分离）（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050301",
+      "title": "鼓架山生态科技产业示范园项目勘察（评定分离）（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgy/1050301.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。鼓架山生态科技产业示范园项目勘察（评定分离）（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050278",
+      "title": "武汉市轨道交通11号线四期工程景观工程（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgy/1050278.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市轨道交通11号线四期工程景观工程（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050304",
+      "title": "武汉·智能网联汽车零部件产业园项目（一期）专用供电工程EPC（评定分离）（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgy/1050304.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉·智能网联汽车零部件产业园项目（一期）专用供电工程EPC（评定分离）（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050305",
+      "title": "商服、住宅项目(阳逻水乡)1号楼(4-12层)室内装修改造工程EPC（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050305.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。商服、住宅项目(阳逻水乡)1号楼(4-12层)室内装修改造工程EPC（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050303",
+      "title": "武汉中医药传承创新中心建设项目（武汉市中医医院谌家矶院区）电力引入及变配电工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050303.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉中医药传承创新中心建设项目（武汉市中医医院谌家矶院区）电力引入及变配电工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050302",
+      "title": "宜居南路（建设十路-三环线）道路排水工程电力工程EPC（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050302.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。宜居南路（建设十路-三环线）道路排水工程电力工程EPC（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050268",
+      "title": "关于“三镇中心（新建商业、商务、居住、防护绿地项目）4#楼VRV空调设备供应及安装工程（评定分离）”延期的公告（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050268.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“三镇中心（新建商业、商务、居住、防护绿地项目）4#楼VRV空调设备供应及安装工程（评定分离）”延期的公告（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050261",
+      "title": "东本二厂地块新建学校项目初步设计（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050261.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。东本二厂地块新建学校项目初步设计（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050183",
+      "title": "枣阳(武汉)离岸科创中心建设项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050183.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。枣阳(武汉)离岸科创中心建设项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050133",
+      "title": "新建居住、公园绿地（铁四院D地块）项目装修工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050133.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。新建居住、公园绿地（铁四院D地块）项目装修工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050131",
+      "title": "问津新城酒店综合体项目一期工程总承包及运营（EPC+O）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050131.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。问津新城酒店综合体项目一期工程总承包及运营（EPC+O）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050113",
+      "title": "湖北武汉段四期河道整治工程（经济技术开发区）勘察",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050113.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。湖北武汉段四期河道整治工程（经济技术开发区）勘察。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050034",
+      "title": "武汉能源规划设计有限公司网谷能源总部2号楼改造升级项目工程总承包（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-17",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1050034.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉能源规划设计有限公司网谷能源总部2号楼改造升级项目工程总承包（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049958",
+      "title": "关于“武汉轨道交通阳逻线物业服务专业委托”文件下载项目负责人变更的公告（第二标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-16",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049958.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉轨道交通阳逻线物业服务专业委托”文件下载项目负责人变更的公告（第二标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049957",
+      "title": "关于“武汉轨道交通8号线物业服务专业委托”文件下载项目负责人变更的公告（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-16",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049957.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉轨道交通8号线物业服务专业委托”文件下载项目负责人变更的公告（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049956",
+      "title": "关于“武汉轨道交通阳逻线物业服务专业委托”文件下载项目负责人变更的公告（第三标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-16",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049956.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉轨道交通阳逻线物业服务专业委托”文件下载项目负责人变更的公告（第三标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049955",
+      "title": "关于“武汉轨道交通8号线物业服务专业委托”文件下载项目负责人变更的公告（第三标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-16",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049955.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉轨道交通8号线物业服务专业委托”文件下载项目负责人变更的公告（第三标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049953",
+      "title": "关于“武汉轨道交通19号线物业服务专业委托”文件下载项目负责人变更的公告（第二标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-16",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049953.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉轨道交通19号线物业服务专业委托”文件下载项目负责人变更的公告（第二标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049965",
+      "title": "小型水库除险加固（新洲区4座）-施工",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "新洲区",
+      "budget": "—",
+      "publishDate": "2026-12-16",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049965.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。小型水库除险加固（新洲区4座）-施工。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049884",
+      "title": "关于“武汉市青山区（化工区）北湖绿城EOD项目滨江特色田园综合体（一期）及生态治理项目监理（评定分离）”延期的公告（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "青山区",
+      "budget": "—",
+      "publishDate": "2026-12-15",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049884.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉市青山区（化工区）北湖绿城EOD项目滨江特色田园综合体（一期）及生态治理项目监理（评定分离）”延期的公告（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049878",
+      "title": "关于“五通片区城市供水管网互联互通与韧性提升工程工程总承包EPC”投标有效期变更的公告（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-15",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049878.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“五通片区城市供水管网互联互通与韧性提升工程工程总承包EPC”投标有效期变更的公告（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049873",
+      "title": "关于“武汉轨道交通3号线物业服务专业委托”文件下载项目负责人变更的公告（第二标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-15",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049873.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉轨道交通3号线物业服务专业委托”文件下载项目负责人变更的公告（第二标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049869",
+      "title": "关于“武汉轨道交通3号线物业服务专业委托”文件下载项目负责人变更的公告（第三标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-15",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049869.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉轨道交通3号线物业服务专业委托”文件下载项目负责人变更的公告（第三标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1049864",
+      "title": "关于“武汉市轨道交通线网及7号线一期三阳路越江隧道蓄电池消隐更新改造工程线网设备用房蓄电池安全提升改造项目（二次）”延期的公告（第一标段）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-15",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygbggg/1049864.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。关于“武汉市轨道交通线网及7号线一期三阳路越江隧道蓄电池消隐更新改造工程线网设备用房蓄电池安全提升改造项目（二次）”延期的公告（第一标段）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050270",
+      "title": "匠心城·徐家棚2027-2030年物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050270.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。匠心城·徐家棚2027-2030年物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050271",
+      "title": "幸福河湖杨春湖项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050271.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。幸福河湖杨春湖项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050265",
+      "title": "武昌区人民法院杨园法庭、中华路法庭改造项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武昌区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050265.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武昌区人民法院杨园法庭、中华路法庭改造项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050266",
+      "title": "武昌区人民法院杨园法庭、中华路法庭改造项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武昌区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050266.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武昌区人民法院杨园法庭、中华路法庭改造项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050308",
+      "title": "新建居住、体育、商业、商务金融、公园绿地项目 (妙墩片)",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050308.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。新建居住、体育、商业、商务金融、公园绿地项目 (妙墩片)。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050311",
+      "title": "新建居住、公园绿地项目(5街坊东地块)",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050311.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。新建居住、公园绿地项目(5街坊东地块)。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050310",
+      "title": "金阳一路（淘金山西路一江北铁路段）新建工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050310.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。金阳一路（淘金山西路一江北铁路段）新建工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050312",
+      "title": "武汉长江新区三里桥街道三村城中村改造项目已征收土地清表及围挡工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "长江新区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050312.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉长江新区三里桥街道三村城中村改造项目已征收土地清表及围挡工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050309",
+      "title": "航发智慧物流园天新六路",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "智能化",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050309.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。航发智慧物流园天新六路。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050163",
+      "title": "江夏经济开发区大桥中科天工地块外线供电配套工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050163.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。江夏经济开发区大桥中科天工地块外线供电配套工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050161",
+      "title": "武汉市新洲区举水省级幸福河湖建设项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "新洲区",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050161.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市新洲区举水省级幸福河湖建设项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050158",
+      "title": "汉理新能华中总部新能源船舶动力系统生产基地项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050158.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。汉理新能华中总部新能源船舶动力系统生产基地项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050159",
+      "title": "武汉国家航天产业基地国防军工文博园（一期）项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050159.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉国家航天产业基地国防军工文博园（一期）项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050066",
+      "title": "祁家湾工业园基础设施配套工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050066.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。祁家湾工业园基础设施配套工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050126",
+      "title": "五环体育中心体育场升级改造项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050126.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。五环体育中心体育场升级改造项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050130",
+      "title": "光谷育桐联投瑞园幼儿园装饰装修项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050130.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。光谷育桐联投瑞园幼儿园装饰装修项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050129",
+      "title": "光谷育桐伟鹏硅谷小镇幼儿园装饰装修项目",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbjh/1050129.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。光谷育桐伟鹏硅谷小镇幼儿园装饰装修项目。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050296",
+      "title": "华中智慧能源谷配套电网工程变电站进线 （二期）西线工程总承包（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "智能化",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050296.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。华中智慧能源谷配套电网工程变电站进线 （二期）西线工程总承包（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050295",
+      "title": "武汉市江岸区排水防涝设施改造工程（一期）勘察（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "江岸区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050295.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市江岸区排水防涝设施改造工程（一期）勘察（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050293",
+      "title": "湖北武汉段四期河道整治工程（经济技术开发区）勘察",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050293.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。湖北武汉段四期河道整治工程（经济技术开发区）勘察。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050292",
+      "title": "幸福二路明渠流域污水管网及配套设施工程设备采购",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050292.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。幸福二路明渠流域污水管网及配套设施工程设备采购。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050291",
+      "title": "两湖隧道工程（南湖段）轨道交通专项监测",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050291.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。两湖隧道工程（南湖段）轨道交通专项监测。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050287",
+      "title": "武汉轨道交通3号线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050287.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通3号线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050288",
+      "title": "武汉轨道交通3号线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050288.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通3号线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050284",
+      "title": "武汉轨道交通3号线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050284.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通3号线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050286",
+      "title": "2026年公路小区供水改造项目设计施工总承包（EPC）（评定分离）第二次",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050286.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。2026年公路小区供水改造项目设计施工总承包（EPC）（评定分离）第二次。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050283",
+      "title": "武汉轨道交通8号线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050283.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通8号线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050285",
+      "title": "武汉轨道交通8号线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050285.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通8号线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050282",
+      "title": "武汉轨道交通8号线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050282.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通8号线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050280",
+      "title": "武汉轨道交通19号线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050280.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通19号线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050281",
+      "title": "武汉轨道交通阳逻线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050281.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通阳逻线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050279",
+      "title": "武汉轨道交通阳逻线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050279.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通阳逻线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050277",
+      "title": "武汉轨道交通19号线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050277.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通19号线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050276",
+      "title": "武汉轨道交通阳逻线物业服务专业委托",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050276.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉轨道交通阳逻线物业服务专业委托。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050275",
+      "title": "武汉天河站集疏运系统工程（一期）监理",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygksl/1050275.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉天河站集疏运系统工程（一期）监理。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050299",
+      "title": "郷伴慈惠农文旅融合村湾建设项目设计施工总承包",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050299.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。郷伴慈惠农文旅融合村湾建设项目设计施工总承包。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050290",
+      "title": "湖北省超能电力有限责任公司特高压实训用房项目工程总承包EPC",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050290.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。湖北省超能电力有限责任公司特高压实训用房项目工程总承包EPC。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050289",
+      "title": "光谷筑芯微电子精密器件智造基地项目配套升级工程工程总承包（EPC）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050289.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。光谷筑芯微电子精密器件智造基地项目配套升级工程工程总承包（EPC）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050187",
+      "title": "芦湾湖路(珞狮南路一南湖大道)工程初步设计",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050187.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。芦湾湖路(珞狮南路一南湖大道)工程初步设计。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050185",
+      "title": "东西湖污水处理厂再生水回用管网完善工程监理（第二次）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050185.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。东西湖污水处理厂再生水回用管网完善工程监理（第二次）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050186",
+      "title": "东西湖污水处理厂再生水回用管网完善工程监理（第二次）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050186.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。东西湖污水处理厂再生水回用管网完善工程监理（第二次）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050184",
+      "title": "武车中路（武车路-武车四路）改造恢复工程施工总承包（评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050184.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武车中路（武车路-武车四路）改造恢复工程施工总承包（评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050181",
+      "title": "武汉市黄陂区后湖泵站110kV变电站增容工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "黄陂区",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050181.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市黄陂区后湖泵站110kV变电站增容工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050180",
+      "title": "武汉市黄陂区后湖泵站110kV变电站增容工程",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "电力",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "黄陂区",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050180.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市黄陂区后湖泵站110kV变电站增容工程。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050177",
+      "title": "光谷新材料生物医药产业化基地项目工程总承包（EPC）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050177.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。光谷新材料生物医药产业化基地项目工程总承包（EPC）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050174",
+      "title": "2026年度新洲区辛冲街、李集街、汪集街高标准农田建设项目施工",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "新洲区",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050174.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。2026年度新洲区辛冲街、李集街、汪集街高标准农田建设项目施工。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050175",
+      "title": "2026年度新洲区辛冲街、李集街、汪集街高标准农田建设项目施工",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "新洲区",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050175.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。2026年度新洲区辛冲街、李集街、汪集街高标准农田建设项目施工。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050176",
+      "title": "甘露山文创城Y17号楼改造提升项目设计施工一体化项目(评定分离）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050176.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。甘露山文创城Y17号楼改造提升项目设计施工一体化项目(评定分离）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050171",
+      "title": "2026年度新洲区辛冲街、李集街、汪集街高标准农田建设项目施工",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "新洲区",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/1050171.jhtml",
+      "tags": [
+        "官方栏目",
+        "中标信息"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。2026年度新洲区辛冲街、李集街、汪集街高标准农田建设项目施工。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050327",
+      "title": "武汉市中西医结合医院日常维修服务第1标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkcgxm/1050327.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市中西医结合医院日常维修服务第1标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050335",
+      "title": "精子质量分析系统、高频电灼仪",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkcgxm/1050335.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。精子质量分析系统、高频电灼仪。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050336",
+      "title": "展览展示厅文旅融合综合提升项目电梯及配套设施采购安装第1标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkcgxm/1050336.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。展览展示厅文旅融合综合提升项目电梯及配套设施采购安装第1标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050317",
+      "title": "武汉市中西医结合医院武汉市中西医结合医院日常维修服务公开招标公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkcgzs/1050317.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市中西医结合医院武汉市中西医结合医院日常维修服务公开招标公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050321",
+      "title": "武汉软件工程职业学院（武汉开放大学）汽车技术应用专业群课程数字化资源活化职称的垂类模型训练工程中标结果公告1标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050321.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉软件工程职业学院（武汉开放大学）汽车技术应用专业群课程数字化资源活化职称的垂类模型训练工程中标结果公告1标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050329",
+      "title": "武汉市人力资源和社会保障局机关武汉市中心城区建设项目工伤保险扩面参保及辅助业务经办中标（成交）结果公告1标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050329.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市人力资源和社会保障局机关武汉市中心城区建设项目工伤保险扩面参保及辅助业务经办中标（成交）结果公告1标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050324",
+      "title": "武汉市人力资源和社会保障局机关武汉市中心城区建设项目工伤保险扩面参保及辅助业务经办中标（成交）结果公告2标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050324.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市人力资源和社会保障局机关武汉市中心城区建设项目工伤保险扩面参保及辅助业务经办中标（成交）结果公告2标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050330",
+      "title": "武汉市人力资源和社会保障局机关武汉市中心城区建设项目工伤保险扩面参保及辅助业务经办中标（成交）结果公告3标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050330.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市人力资源和社会保障局机关武汉市中心城区建设项目工伤保险扩面参保及辅助业务经办中标（成交）结果公告3标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050332",
+      "title": "武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告5标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050332.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告5标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050319",
+      "title": "武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告4标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050319.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告4标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050314",
+      "title": "武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告2标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050314.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告2标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050322",
+      "title": "武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告8标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050322.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告8标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050320",
+      "title": "武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告9标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050320.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告9标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050328",
+      "title": "武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告3标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050328.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告3标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050315",
+      "title": "武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告1标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050315.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市消防救援支队武汉市消防救援支队2026年度装备采购项目（灭火救援装备项目二）中标（成交）结果公告1标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050318",
+      "title": "武汉市蔡甸区人民法院2027年蔡甸区人民法院物业管理服务中标（成交）结果公告1标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "蔡甸区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050318.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市蔡甸区人民法院2027年蔡甸区人民法院物业管理服务中标（成交）结果公告1标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050316",
+      "title": "武汉市中心医院2026年信息化建设项目短信平台服务（第二次）中标结果公告1标段",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "智能化",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzbgg/1050316.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市中心医院2026年信息化建设项目短信平台服务（第二次）中标结果公告1标段。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050334",
+      "title": "武汉市群众艺术馆展览展示厅文旅融合综合提升项目电梯及配套设施采购安装竞争性磋商公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkcgzs/1050334.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市群众艺术馆展览展示厅文旅融合综合提升项目电梯及配套设施采购安装竞争性磋商公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050264",
+      "title": "P（2026）223号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050264.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）223号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050262",
+      "title": "P（2026）222号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050262.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）222号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050260",
+      "title": "P（2026）221号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050260.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）221号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050259",
+      "title": "P（2026）220号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050259.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）220号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050258",
+      "title": "P（2026）219号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050258.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）219号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050257",
+      "title": "P（2026）218号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050257.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）218号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050254",
+      "title": "P（2026）217号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050254.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）217号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050255",
+      "title": "工DXH（2026）009号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050255.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。工DXH（2026）009号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050256",
+      "title": "工HP（2026）017号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050256.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。工HP（2026）017号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050072",
+      "title": "P（2026）216号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050072.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）216号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050071",
+      "title": "P（2026）215号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050071.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）215号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050069",
+      "title": "P（2026）214号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050069.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）214号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050068",
+      "title": "工HP（2026）020号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050068.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。工HP（2026）020号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050067",
+      "title": "P（2026）213号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050067.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）213号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050065",
+      "title": "P（2026）212号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050065.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）212号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050064",
+      "title": "工HP（2026）019号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050064.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。工HP（2026）019号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050062",
+      "title": "工HP（2026）018号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050062.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。工HP（2026）018号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050063",
+      "title": "工CD（2026）28号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050063.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。工CD（2026）28号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.016Z"
+    },
+    {
+      "id": "wh_1050061",
+      "title": "P（2026）211号成交公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkzd/1050061.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。P（2026）211号成交公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050074",
+      "title": "武工告字（2026年）96号-工XZ(2026) 011号出让公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-18",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygktdgs/1050074.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武工告字（2026年）96号-工XZ(2026) 011号出让公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050273",
+      "title": "武汉市江岸区君安大厦10-14层房地产及莹湖公寓2栋1层B室、C室车库",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "江岸区",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050273.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉市江岸区君安大厦10-14层房地产及莹湖公寓2栋1层B室、C室车库。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050272",
+      "title": "武汉阳逻建设开发有限公司100%股权",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-22",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050272.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。武汉阳逻建设开发有限公司100%股权。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050194",
+      "title": "日产天籁牌（鄂WYE839）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050194.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。日产天籁牌（鄂WYE839）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050202",
+      "title": "海格牌/客车47座（鄂AQ6663）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050202.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。海格牌/客车47座（鄂AQ6663）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050210",
+      "title": "本田雅阁牌（鄂AS8275）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050210.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。本田雅阁牌（鄂AS8275）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050189",
+      "title": "金杯牌（鄂AZR695）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050189.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。金杯牌（鄂AZR695）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050197",
+      "title": "思威牌（鄂AR877U）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050197.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。思威牌（鄂AR877U）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050205",
+      "title": "别克牌（鄂WWE621）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050205.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。别克牌（鄂WWE621）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050213",
+      "title": "别克牌（鄂WA3576）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050213.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。别克牌（鄂WA3576）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050192",
+      "title": "本田牌CRV（鄂A56E89）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050192.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。本田牌CRV（鄂A56E89）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050200",
+      "title": "别克牌（鄂ANL709）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050200.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。别克牌（鄂ANL709）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050208",
+      "title": "北京现代牌（鄂AL5177）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050208.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。北京现代牌（鄂AL5177）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050195",
+      "title": "金杯牌（鄂ALC581）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050195.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。金杯牌（鄂ALC581）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050203",
+      "title": "东风日产牌（鄂A30Q37）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050203.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。东风日产牌（鄂A30Q37）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050211",
+      "title": "鄂A6L4C6等4台车辆（三次挂牌）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050211.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。鄂A6L4C6等4台车辆（三次挂牌）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050190",
+      "title": "纳智捷牌（鄂A177A9）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050190.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。纳智捷牌（鄂A177A9）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050198",
+      "title": "奥迪牌A6L（鄂W6862W）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050198.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。奥迪牌A6L（鄂W6862W）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050206",
+      "title": "丰田牌（鄂A1U839）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050206.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。丰田牌（鄂A1U839）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050214",
+      "title": "别克牌（鄂AZ2C18）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050214.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。别克牌（鄂AZ2C18）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1050193",
+      "title": "众泰牌电动车（鄂AD12002）",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "建设工程",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-21",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygkgppl/1050193.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。众泰牌电动车（鄂AD12002）。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1049591",
+      "title": "万通技校宿舍经营权结果公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-11",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygknccqcjgg/1049591.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。万通技校宿舍经营权结果公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1049655",
+      "title": "向阳村一期3号商铺结果公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-11",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygknccqcjgg/1049655.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。向阳村一期3号商铺结果公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1049709",
+      "title": "向阳村一期9号商铺结果公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-11",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygknccqcjgg/1049709.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。向阳村一期9号商铺结果公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1049562",
+      "title": "向阳村一期10号商铺结果公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-11",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygknccqcjgg/1049562.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。向阳村一期10号商铺结果公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1049696",
+      "title": "向阳村一期11号商铺结果公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-11",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygknccqcjgg/1049696.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。向阳村一期11号商铺结果公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "wh_1049554",
+      "title": "向阳村一期5号商铺结果公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "其他",
+      "sector": "政府采购",
+      "region": "湖北省武汉市",
+      "city": "武汉市",
+      "budget": "—",
+      "publishDate": "2026-12-11",
+      "publishTime": "",
+      "deadline": "详见原文",
+      "sourceId": "whggzy",
+      "sourceName": "武汉市公共资源交易电子服务系统",
+      "originalUrl": "https://ggzyfw.wuhan.gov.cn/whggzy/jygknccqcjgg/1049554.jhtml",
+      "tags": [
+        "官方栏目",
+        "招标公告"
+      ],
+      "intro": "本条数据来自武汉市公共资源交易电子服务系统公开栏目。向阳村一期5号商铺结果公告。详细内容请以公告原文为准。",
+      "pros": [
+        "官方公开栏目，来源权威",
+        "实时更新，信息及时"
+      ],
+      "cons": [
+        "请以公告原文为最终依据",
+        "栏目数据可能存在短暂同步延迟"
+      ],
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:34.017Z"
+    },
+    {
+      "id": "live_1797997481049_709",
+      "title": "重庆理工大学花溪校区学生公寓电力维修改造项目(CQS26B00180)竞争性磋商公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "电力",
+      "sector": "政府采购",
+      "region": "重庆市",
+      "city": "重庆市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "deadline": "详见原文",
+      "sourceId": "ccgp",
+      "sourceName": "中国政府采购网",
+      "originalUrl": "http://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202612/t20261223_27929863.htm",
+      "tags": [
+        "电力",
+        "中国政采"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：重庆理工大学花溪校区学生公寓电力维修改造项目(CQS26B00180)竞争性磋商公告 重庆理工大学花溪校区学生公寓电力维修改造项目(CQS26B00180)竞争性磋商公告 t-list-bid\"> 重庆理工大学花溪校区学生公寓电力维修改造项目(CQS26B00180)竞争性磋商公告 重庆理工大学花溪校区学生公寓电力维修…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准",
+        "资金占用较大，需评估现金流与保函额度"
+      ],
+      "keyword": "电力",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_744",
+      "title": "利辛县中医院电力及供水改造维修项目（二次）第二包成交结果公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "电力",
+      "sector": "政府采购",
+      "region": "安徽省",
+      "city": "安徽省",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "deadline": "详见原文",
+      "sourceId": "ccgp",
+      "sourceName": "中国政府采购网",
+      "originalUrl": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261223_27929563.htm",
+      "tags": [
+        "电力",
+        "中国政采"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：利辛县中医院电力及供水改造维修项目（二次）第二包成交结果公告 利辛县中医院电力及供水改造维修项目（二次）第二包成交结果公告 利辛县中医院电力及供水改造维修项目（二次）第二包成交结果公告 一、项目编号：BZLX2026CG687号二、项目名称：利辛县中医院电力及供水改造维修项目（二次）三、成交信息：供应商名称：安徽丰洲建…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "电力",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_539",
+      "title": "利辛县中医院电力及供水改造维修项目（二次）第一包成交结果公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "电力",
+      "sector": "政府采购",
+      "region": "安徽省",
+      "city": "安徽省",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "deadline": "详见原文",
+      "sourceId": "ccgp",
+      "sourceName": "中国政府采购网",
+      "originalUrl": "http://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261223_27929418.htm",
+      "tags": [
+        "电力",
+        "中国政采"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：利辛县中医院电力及供水改造维修项目（二次）第一包成交结果公告 利辛县中医院电力及供水改造维修项目（二次）第一包成交结果公告 利辛县中医院电力及供水改造维修项目（二次）第一包成交结果公告 一、项目编号：BZLX2026CG687号二、项目名称：利辛县中医院电力及供水改造维修项目（二次）三、成交信息：供应商名称：安徽丽华建…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "电力",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_358",
       "title": "相城区 高铁新城数智低空产业园二期项目装修工程【招标计划】",
       "companyName": "详见原文公告",
       "agency": "—",
@@ -616,10 +5660,10 @@
       ],
       "keyword": "招标",
       "isDemo": false,
-      "createdAt": "2026-12-23T04:40:20.834Z"
+      "createdAt": "2026-12-23T03:44:41.049Z"
     },
     {
-      "id": "live_1798000820834_722",
+      "id": "live_1797997481049_594",
       "title": "姑苏区 供水管网设施漏损控制提标改造项目(二期)-市政管道更新一标段重新招标公告",
       "companyName": "详见原文公告",
       "agency": "—",
@@ -647,10 +5691,10 @@
       ],
       "keyword": "招标",
       "isDemo": false,
-      "createdAt": "2026-12-23T04:40:20.834Z"
+      "createdAt": "2026-12-23T03:44:41.049Z"
     },
     {
-      "id": "live_1798000820834_876",
+      "id": "live_1797997481049_896",
       "title": "高新区 苏州高新区光子产业园融合发展项目（塘基港和旱泾浜应急水闸建设工程）【招标计划】",
       "companyName": "详见原文公告",
       "agency": "—",
@@ -679,7 +5723,225 @@
       ],
       "keyword": "招标",
       "isDemo": false,
-      "createdAt": "2026-12-23T04:40:20.834Z"
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_595",
+      "title": "北京市住房和城乡建设委员会关于暂停本市房屋建筑和市政基础设施工程建筑业企业信用评价应用工作的通知",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "北京市",
+      "city": "北京市",
+      "budget": "—",
+      "publishDate": "2026-12-15",
+      "deadline": "详见原文",
+      "sourceId": "pv_北京",
+      "sourceName": "北京公共资源交易网",
+      "originalUrl": "https://ggzyfw.beijing.gov.cn/hyzx/20261215/5826988.html",
+      "tags": [
+        "招标",
+        "北京交易"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：北京市住房和城乡建设委员会关于暂停本市房屋建筑和市政基础设施工程建筑业企业信用评价应用工作的通知 北京市住房和城乡建设委员会关于暂停本市房屋建筑和市政基础设施工程建筑业企业信用评价应用工作的通知 .html\">行业资讯 北京市住房和城乡建设委员会关于暂停本市房屋建筑和市政基础设施工程建筑业企业信用评价应用工作的通知 […。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "招标",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_300",
+      "title": "北京市住房城乡建设委员会发布房屋建筑和市政基础设施工程招标投标典型违法案例",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "北京市",
+      "city": "北京市",
+      "budget": "—",
+      "publishDate": "2026-09-30",
+      "deadline": "详见原文",
+      "sourceId": "pv_北京",
+      "sourceName": "北京公共资源交易网",
+      "originalUrl": "https://ggzyfw.beijing.gov.cn/hyzx/20260924/5727079.html",
+      "tags": [
+        "招标",
+        "北京交易"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：北京市住房城乡建设委员会发布房屋建筑和市政基础设施工程招标投标典型违法案例 北京市住房城乡建设委员会发布房屋建筑和市政基础设施工程招标投标典型违法案例 推进全国统一大市场战略合作协议 [2026-09-30] 北京市住房城乡建设委员会发布房屋建筑和市政基础设施工程招标投标典型违法案例 [2026-09-24] 通知通告…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "招标",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_120",
+      "title": "关于暂停本市房屋建筑和市政基础设施工程建筑业企业信用评价在招投标活动中应用的通知",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "北京市",
+      "city": "北京市",
+      "budget": "—",
+      "publishDate": "2026-12-17",
+      "deadline": "详见原文",
+      "sourceId": "pv_北京",
+      "sourceName": "北京公共资源交易网",
+      "originalUrl": "https://ggzyfw.beijing.gov.cn/tzgg/20261215/5826513.html",
+      "tags": [
+        "招标",
+        "北京交易"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：关于暂停本市房屋建筑和市政基础设施工程建筑业企业信用评价在招投标活动中应用的通知 关于暂停本市房屋建筑和市政基础设施工程建筑业企业信用评价在招投标活动中应用的通知 项目电子交易流程操作培训的通知 [2026-12-17] 关于暂停本市房屋建筑和市政基础设施工程建筑业企业信用评价在招投标活动中应用的通知 [2026-12…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "招标",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_513",
+      "title": "天津港保税区生态环境和城市管理局 天津港保税区空港、海港区域2027-2029年园林绿化、市容环卫、市政设施、站网河湖养护服务项目 (项目编号:XYGK2026-0303)中标公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "中标信息",
+      "category": "智能化",
+      "sector": "建设工程",
+      "region": "天津市",
+      "city": "天津市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "deadline": "详见原文",
+      "sourceId": "pv_天津",
+      "sourceName": "天津公共资源交易网",
+      "originalUrl": "https://ggzy.zwfwb.tj.gov.cn/jyxxcgjg/1808423.jhtml",
+      "tags": [
+        "招标",
+        "天津交易"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：天津港保税区生态环境和城市管理局 天津港保税区空港、海港区域2027-2029年园林绿化、市容环卫、市政设施、站网河湖养护服务项目 (项目编号:XYGK2026-0303)中标公告 天津港保税区生态环境和城市管理局 天津港保税区空港、海港区域2027-2029年园林绿化、市容环卫、市政设施、站网河湖养护服务项目 (项目…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "招标",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_754",
+      "title": "天津市数字化城市管理考核中心道路专用检测车配套服务项目_第2包(项目编号:SHGP-2026-B747)合同公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "市政",
+      "sector": "建设工程",
+      "region": "天津市",
+      "city": "天津市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "deadline": "详见原文",
+      "sourceId": "pv_天津",
+      "sourceName": "天津公共资源交易网",
+      "originalUrl": "https://ggzy.zwfwb.tj.gov.cn/jyxxhtys/1808457.jhtml",
+      "tags": [
+        "招标",
+        "天津交易"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：天津市数字化城市管理考核中心道路专用检测车配套服务项目_第2包(项目编号:SHGP-2026-B747)合同公告 天津市数字化城市管理考核中心道路专用检测车配套服务项目_第2包(项目编号:SHGP-2026-B747)合同公告 家具（办公桌（大））(项目编号:市本级〔2026〕425101号)合同公告 2026-12-…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯",
+        "资金来源相对稳定，回款有保障"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "招标",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481049_83",
+      "title": "中心城区老旧污水管网改建工程监理3标段合同订立信息公告",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "天津市",
+      "city": "天津市",
+      "budget": "—",
+      "publishDate": "2026-12-23",
+      "deadline": "详见原文",
+      "sourceId": "pv_天津",
+      "sourceName": "天津公共资源交易网",
+      "originalUrl": "https://ggzy.zwfwb.tj.gov.cn/jyxxhtxx/1808404.jhtml",
+      "tags": [
+        "招标",
+        "天津交易"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：中心城区老旧污水管网改建工程监理3标段合同订立信息公告 中心城区老旧污水管网改建工程监理3标段合同订立信息公告 2026-12-22 中心城区老旧污水管网改建工程监理3标段合同订立信息公告 2026-12-23 天津堃泰资产管理运营有限公司津南区八里台镇碧桂园凤锦庭院52号楼装饰装修项目一期施工合同订立信息公告 202…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "招标",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.049Z"
+    },
+    {
+      "id": "live_1797997481050_213",
+      "title": "关于印发《四川省房屋建筑和市政工程工程量清单招标投标报价评审办法》的通知",
+      "companyName": "详见原文公告",
+      "agency": "—",
+      "stage": "招标公告",
+      "category": "房屋建筑",
+      "sector": "建设工程",
+      "region": "四川省",
+      "city": "四川省",
+      "budget": "—",
+      "publishDate": "2026-08-24",
+      "deadline": "详见原文",
+      "sourceId": "pv_四川",
+      "sourceName": "四川公共资源交易网",
+      "originalUrl": "https://ggzyjy.sc.gov.cn/xwzx/001003/20260824/010dc49f-707a-4362-87ac-5f9cc6823225.html",
+      "tags": [
+        "招标",
+        "四川交易"
+      ],
+      "intro": "本条目由系统自动抓取，摘要：关于印发《四川省房屋建筑和市政工程工程量清单招标投标报价评审办法》的通知 关于印发《四川省房屋建筑和市政工程工程量清单招标投标报价评审办法》的通知 关于印发《四川省房屋建筑和市政工程工程量清单招标投标报价评审办法》的通知 2026-08-24 <a href=\"/xwzx/001003/20260824/ce6da87…。详细技术参数、资格条件与投标要求请点击下方「查看原文」核对公告原文。",
+      "pros": [
+        "公开渠道发布，信息来源可追溯"
+      ],
+      "cons": [
+        "招标公告内容可能更新，请以原文为准"
+      ],
+      "keyword": "招标",
+      "isDemo": false,
+      "createdAt": "2026-12-23T03:44:41.050Z"
     }
   ],
   "companies": [],
@@ -983,8 +6245,8 @@
       "伊犁州"
     ]
   },
-  "lastCrawlAt": "2026-12-23T04:40:20.834Z",
+  "lastCrawlAt": "2026-12-23T05:36:32.767Z",
   "crawlLog": [],
-  "liveCount": 3,
+  "liveCount": 6,
   "demoCount": 0
 }
