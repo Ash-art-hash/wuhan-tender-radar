@@ -97,12 +97,30 @@ function regionHit(region, val) {
   if (val === '省外') return !/湖北|武汉|江苏|浙江|安徽|上海|山东|福建|江西|广东|北京/.test(region) && region !== '其他';
   return region.indexOf(val) >= 0;
 }
+// 七大区 → 省级地区映射（用于补齐缺失 area 字段的数据）
+const AREA_PROVINCES = {
+  '华东': ['上海市', '江苏省', '浙江省', '安徽省', '福建省', '江西省', '山东省'],
+  '华北': ['北京市', '天津市', '河北省', '山西省', '内蒙古自治区'],
+  '东北': ['辽宁省', '吉林省', '黑龙江省'],
+  '华中': ['河南省', '湖北省', '湖南省'],
+  '华南': ['广东省', '广西壮族自治区', '海南省'],
+  '西南': ['重庆市', '四川省', '贵州省', '云南省', '西藏自治区'],
+  '西北': ['陕西省', '甘肃省', '青海省', '宁夏回族自治区', '新疆维吾尔自治区'],
+};
+function inferArea(region) {
+  const r = String(region || '');
+  for (const [area, provs] of Object.entries(AREA_PROVINCES)) {
+    if (provs.some((p) => r.includes(p.replace(/(省|市|自治区|壮族|回族|维吾尔)/g, '')))) return area;
+  }
+  return '其他';
+}
+
 // 信息库四级树：大区 → 省份 → 城市 → 条目（浏览器版，与后端 buildLibraryTree 一致）
 function buildLibraryTree(tenders) {
   const order = ['华东', '华北', '东北', '华中', '华南', '西南', '西北'];
   const areaMap = {};
   (tenders || []).forEach((t) => {
-    const area = t.area || '其他';
+    const area = t.area || inferArea(t.region);
     const prov = t.region || '其他';
     const city = t.city || prov;
     if (!areaMap[area]) areaMap[area] = { area, total: 0, provinces: {}, byStage: {}, byCategory: {} };
@@ -973,21 +991,24 @@ function renderLibraryBoard(areas) {
   const map = {};
   areas.forEach((a) => { map[a.area] = a; });
   const order = ['西北', '华北', '东北', '华中', '华东', '西南', '华南'];
-  // 各大区色块（SVG path）
-  const paths = order.filter((n) => map[n] && AREA_SHAPES[n]).map((name) => {
+  // 七大区色块始终全部渲染，无数据的大区以浅灰显示，保证地图完整
+  const paths = order.map((name) => {
     const a = map[name];
     const s = AREA_SHAPES[name];
-    return `<path class="map-area" id="maparea-${name}" d="${s.d}" fill="${s.color}"
+    const total = a ? a.total : 0;
+    const fill = total > 0 ? s.color : '#dfe5ee';
+    return `<path class="map-area" id="maparea-${name}" d="${s.d}" fill="${fill}"
       onclick="openAreaBoard('${esc(name)}')">
-      <title>${esc(name)} · ${a.total} 条</title></path>`;
+      <title>${esc(name)} · ${total} 条</title></path>`;
   }).join('');
   // 区域文字标签
-  const labels = order.filter((n) => map[n] && AREA_SHAPES[n]).map((name) => {
+  const labels = order.map((name) => {
     const a = map[name];
     const s = AREA_SHAPES[name];
+    const total = a ? a.total : 0;
     return `<g class="map-label" onclick="openAreaBoard('${esc(name)}')">
       <text x="${s.lx}" y="${s.ly}" class="ml-name">${esc(name)}</text>
-      <text x="${s.lx}" y="${s.ly + 16}" class="ml-count">${a.total}条</text>
+      <text x="${s.lx}" y="${s.ly + 16}" class="ml-count">${total}条</text>
     </g>`;
   }).join('');
   box.innerHTML = `
