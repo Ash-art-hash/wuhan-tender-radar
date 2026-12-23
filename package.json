@@ -1,0 +1,16 @@
+{
+  "name": "tender-radar",
+  "version": "1.0.0",
+  "description": "招标信息自动抓取与追踪网站",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@tencent-ai/workbuddy-cloud-sdk": "^0.1.4-dev.7a7e653.202612091055",
+    "nodemailer": "^10.6.7"
+  }
+}

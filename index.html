@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bidly · 招标信息追踪</title>
+  <meta name="description" content="全国招标信息追踪与信息库，覆盖电力、市政、房屋建筑领域，提供项目详情与相关企业信息。" />
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+  <!-- 云服务 SDK（CDN）：用于访客邮件订阅数据上云 -->
+  <script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+  <script>
+    window.WB_CLOUD_CONFIG = {
+      endpoint: 'https://tender-radar-15748.app.workbuddy.host',
+      publishableKey: 'wbpk_4f4lpqNIkGL26xjr439ikN_UzqzG14rc7fN1VDRWnL0tzA4o9VbU9l2'
+    };
+  </script>
+  <base href="./" />
+  <link rel="stylesheet" href="styles.css?v=20261221m" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark">
+          <svg viewBox="0 0 48 48" width="38" height="38" role="img" aria-label="Bidly 卡通标志">
+            <!-- 扫描波纹 -->
+            <path d="M6 20a18 18 0 0 1 36 0" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M11 20a13 13 0 0 1 26 0" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- 天线 -->
+            <line x1="24" y1="4" x2="24" y2="10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="24" cy="4" r="2.6" fill="#ffd45e"/>
+            <!-- 雷达脸 -->
+            <circle cx="24" cy="25" r="12" fill="#fff"/>
+            <!-- 眼睛 -->
+            <circle cx="19.5" cy="23" r="2" fill="#1f5fd6"/>
+            <circle cx="28.5" cy="23" r="2" fill="#1f5fd6"/>
+            <!-- 笑脸 -->
+            <path d="M19 28q5 5 10 0" fill="none" stroke="#1f5fd6" stroke-width="2.2" stroke-linecap="round"/>
+            <!-- 腮红 -->
+            <circle cx="16" cy="27" r="1.6" fill="#ff9aa2"/>
+            <circle cx="32" cy="27" r="1.6" fill="#ff9aa2"/>
+            <!-- 底座 -->
+            <rect x="20" y="37" width="8" height="4" rx="2" fill="rgba(255,255,255,.85)"/>
+            <rect x="16" y="41" width="16" height="3" rx="1.5" fill="rgba(255,255,255,.85)"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>Bidly</strong><small>招标信息追踪平台</small></span>
+      </a>
+      <button class="subscribe-btn" id="subscribeBtn" onclick="openSubscribe()" type="button" title="订阅关键词，邮箱提醒">🔔 订阅提醒</button>
+      <nav class="main-nav">
+        <a href="./" data-nav="home">招标信息</a>
+        <a href="#/library" data-nav="library">信息库</a>
+        <a href="#/companies" data-nav="companies">企业库</a>
+        <a href="#/sources" data-nav="sources">数据源</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 邮件订阅弹窗 -->
+  <div class="sub-overlay" id="subOverlay" onclick="if(event.target===this)closeSubscribe()">
+    <div class="sub-modal" role="dialog" aria-label="邮件订阅">
+      <div class="sub-head">
+        <h2>✉️ 邮件订阅提醒</h2>
+        <button class="sub-close" onclick="closeSubscribe()" type="button" aria-label="关闭">×</button>
+      </div>
+      <div class="sub-body">
+        <p class="sub-desc">网站每 30 分钟更新一次，订阅后匹配你关键词的新公告会实时发邮件提醒你。无需注册、无需记密码。</p>
+        <div class="sub-input-row">
+          <input id="subEmailInput" type="email" placeholder="你的邮箱，如 name@example.com" maxlength="80" />
+        </div>
+        <div class="sub-input-row" style="margin-top:8px">
+          <input id="subKwInput" type="text" placeholder="关键词，多个用逗号分隔：武汉,电力,智能化" maxlength="120" />
+        </div>
+        <div style="margin-top:12px">
+          <button class="btn btn-primary" onclick="addSubscription()" type="button" style="width:100%">订阅提醒</button>
+        </div>
+        <div class="sub-status" id="subStatus"></div>
+      </div>
+    </div>
+  </div>
+
+  <button id="backBtn" class="back-float" onclick="goBack()" title="返回上一页" aria-label="返回上一页">← 返回</button>
+
+  <!-- 全站悬浮吉祥物：点击弹出联系作者，可关闭 -->
+  <div class="buddy-float" id="buddyFloat">
+    <div class="buddy-panel" id="buddyPanel">
+      <button class="buddy-close" onclick="closeBuddyPanel(event)" type="button" aria-label="关闭">×</button>
+      <div id="buddyPanelBody"></div>
+    </div>
+    <button class="buddy-fab" id="buddyFab" type="button" onclick="pokeBuddy()" aria-label="联系作者" title="联系作者">
+      <svg viewBox="0 0 100 100" width="64" height="64" role="img" aria-label="Bidly 吉祥物">
+        <path d="M12 42a38 38 0 0 1 76 0" fill="none" stroke="rgba(31,95,214,.25)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M22 42a28 28 0 0 1 56 0" fill="none" stroke="rgba(31,95,214,.4)" stroke-width="3" stroke-linecap="round"/>
+        <line x1="50" y1="8" x2="50" y2="22" stroke="#1f5fd6" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="50" cy="7" r="5" fill="#ffd45e" class="buddy-antenna"/>
+        <circle cx="50" cy="52" r="25" fill="#1f5fd6"/>
+        <circle cx="50" cy="52" r="20" fill="#fff"/>
+        <g id="buddyFace">
+          <circle class="buddy-eye" cx="41" cy="49" r="3.2" fill="#1f5fd6"/>
+          <circle class="buddy-eye" cx="59" cy="49" r="3.2" fill="#1f5fd6"/>
+          <path class="buddy-mouth" d="M42 57q8 7 16 0" fill="none" stroke="#1f5fd6" stroke-width="2.6" stroke-linecap="round"/>
+          <circle class="buddy-blush" cx="36" cy="55" r="2.4" fill="#ff9aa2"/>
+          <circle class="buddy-blush" cx="64" cy="55" r="2.4" fill="#ff9aa2"/>
+        </g>
+        <ellipse cx="40" cy="79" rx="6" ry="3" fill="#1f5fd6"/>
+        <ellipse cx="60" cy="79" rx="6" ry="3" fill="#1f5fd6"/>
+      </svg>
+    </button>
+  </div>
+
+  <main id="app" class="container">
+    <div class="loading"><span></span> 正在加载招标信息…</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Bidly</strong>
+      </div>
+      <div class="footer-note">
+        <p>信息来自公开渠道，投标决策请以公告原文为准。</p>
+        <p id="footerMeta">数据来源：公共资源交易网 / 政府采购网等</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js?v=20261221m"></script>
+  <script src="app.js?v=20261221m"></script>
+  <script>
+    // 加载兜底：若 8 秒后仍停留在加载态，提示用户刷新（清缓存）
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        var app = document.getElementById('app');
+        if (app && /正在加载/.test(app.innerHTML)) {
+          app.innerHTML = '<div class="empty" style="padding:60px 20px">' +
+            '<div class="big" style="font-size:40px">🔄</div>' +
+            '<div style="margin:12px 0;font-size:15px">页面加载较慢，可能是缓存了旧版本。</div>' +
+            '<button onclick="var u=new URL(location.href);u.searchParams.set(\'_t\',Date.now());location.href=u.toString()" style="padding:10px 20px;border:none;background:#1f5fd6;color:#fff;border-radius:8px;font-size:14px;cursor:pointer">强制刷新</button>' +
+            '</div>';
+        }
+      }, 8000);
+    });
+  </script>
+</body>
+</html>

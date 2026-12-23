@@ -1,0 +1,260 @@
+[
+  {
+    "source": "武汉市公共资源交易电子服务系统",
+    "status": "ok",
+    "count": 150,
+    "at": "2026-12-23T03:44:34.017Z"
+  },
+  {
+    "source": "中国政府采购网",
+    "status": "ok",
+    "count": 34,
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "武汉市公共资源交易电子服务系统",
+    "status": "empty",
+    "error": "未匹配到关键词条目",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "江苏省公共资源交易网",
+    "status": "degraded",
+    "error": "HTTP 404",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "泰州市公共资源交易网",
+    "status": "degraded",
+    "error": "HTTP 403",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "江苏政府采购网",
+    "status": "degraded",
+    "error": "This operation was aborted",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "中国招标投标公共服务平台",
+    "status": "empty",
+    "error": "未匹配到关键词条目",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "全国公共资源交易平台",
+    "status": "degraded",
+    "error": "HTTP 404",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "南京市公共资源交易中心",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "苏州市公共资源交易中心",
+    "status": "ok",
+    "count": 4,
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "上海市公共资源交易平台",
+    "status": "empty",
+    "error": "未匹配到关键词条目",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "上海政府采购网",
+    "status": "degraded",
+    "error": "HTTP 404",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "浙江省公共资源交易服务平台",
+    "status": "degraded",
+    "error": "This operation was aborted",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "浙江政府采购网",
+    "status": "degraded",
+    "error": "HTTP 404",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "安徽省公共资源交易监管网",
+    "status": "empty",
+    "error": "未匹配到关键词条目",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "安徽政府采购网",
+    "status": "degraded",
+    "error": "HTTP 404",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "山东省公共资源交易网",
+    "status": "degraded",
+    "error": "HTTP 502",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "福建省公共资源交易电子公共服务平台",
+    "status": "empty",
+    "error": "未匹配到关键词条目",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "江西省公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "北京公共资源交易网",
+    "status": "ok",
+    "count": 12,
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "天津公共资源交易网",
+    "status": "ok",
+    "count": 7,
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "河北公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "山西公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "内蒙古公共资源交易网",
+    "status": "empty",
+    "error": "未匹配到关键词条目",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "辽宁公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.049Z"
+  },
+  {
+    "source": "吉林公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "黑龙江公共资源交易网",
+    "status": "degraded",
+    "error": "This operation was aborted",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "河南公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "湖北公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "湖南公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "广东公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "广西公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "海南公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "重庆公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "四川公共资源交易网",
+    "status": "ok",
+    "count": 1,
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "贵州公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "云南公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "西藏公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "陕西公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "甘肃公共资源交易网",
+    "status": "degraded",
+    "error": "HTTP 412",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "青海公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "宁夏公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  },
+  {
+    "source": "新疆公共资源交易网",
+    "status": "degraded",
+    "error": "fetch failed",
+    "at": "2026-12-23T03:44:41.050Z"
+  }
+]
