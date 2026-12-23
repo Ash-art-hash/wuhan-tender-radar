@@ -130,7 +130,7 @@ main { min-height: 60vh; padding-top: 26px; padding-bottom: 48px; }
 .list-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
 .list-head .count { font-size: 13px; color: var(--ink-3); margin-right: auto; }
 .sort-select { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13px; color: var(--ink-2); background: #fff; cursor: pointer; }
-/* 视角切换按钮：仅看泰州 / 全部地区 */
+/* 视角切换按钮：仅看武汉 / 全部地区 */
 .scope-toggle {
   border: 1px solid var(--brand); background: #fff; color: var(--brand);
   border-radius: 999px; padding: 6px 14px; font-size: 12.5px; font-weight: 600;
@@ -138,6 +138,11 @@ main { min-height: 60vh; padding-top: 26px; padding-bottom: 48px; }
 }
 .scope-toggle:hover { background: var(--brand-soft); }
 .scope-toggle.focus { background: var(--brand); color: #fff; box-shadow: 0 2px 8px rgba(31,95,214,.2); }
+.scope-areas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; padding: 10px 14px; background: var(--brand-soft); border: 1px solid #d8e5fb; border-radius: 10px; }
+.scope-areas-tip { font-size: 12.5px; color: var(--ink-2); margin-right: 4px; }
+.scope-chip { border: 1px solid #c7d9f7; background: #fff; color: var(--brand); border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; cursor: pointer; transition: .15s; }
+.scope-chip:hover { background: #eaf1ff; }
+.scope-chip.on { background: var(--brand); color: #fff; border-color: var(--brand); }
 .tender-list { display: flex; flex-direction: column; gap: 12px; }
 .tender-card {
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
