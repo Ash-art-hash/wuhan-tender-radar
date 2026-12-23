@@ -195,7 +195,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "HTTP 403"
     },
     {
       "id": "sdggzy",
@@ -221,7 +221,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "This operation was aborted"
     },
     {
       "id": "jxggzy",
@@ -246,9 +246,9 @@
       "searchUrl": "https://ggzyfw.beijing.gov.cn/",
       "focus": "北京市工程建设、政府采购交易信息",
       "priority": 3,
-      "status": "ok",
-      "lastCount": 12,
-      "lastError": null
+      "status": "degraded",
+      "lastCount": 0,
+      "lastError": "fetch failed"
     },
     {
       "id": "pv_天津",
@@ -262,7 +262,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "This operation was aborted"
     },
     {
       "id": "pv_河北",
@@ -290,7 +290,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "This operation was aborted"
     },
     {
       "id": "pv_内蒙古",
@@ -304,7 +304,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "This operation was aborted"
     },
     {
       "id": "pv_辽宁",
@@ -318,7 +318,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "This operation was aborted"
     },
     {
       "id": "pv_吉林",
@@ -332,7 +332,7 @@
       "priority": 3,
       "status": "degraded",
       "lastCount": 0,
-      "lastError": "fetch failed"
+      "lastError": "This operation was aborted"
     },
     {
       "id": "pv_黑龙江",
@@ -6245,8 +6245,8 @@
       "伊犁州"
     ]
   },
-  "lastCrawlAt": "2026-12-23T05:36:32.767Z",
+  "lastCrawlAt": "2026-12-23T05:45:50.111Z",
   "crawlLog": [],
-  "liveCount": 6,
+  "liveCount": 3,
   "demoCount": 0
 }
