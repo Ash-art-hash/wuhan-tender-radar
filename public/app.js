@@ -84,7 +84,14 @@ function matchTender(t, q) {
   if (q.sector && q.sector !== '全部' && (t.sector || '建设工程') !== q.sector) return false;
   if (q.category && q.category !== '全部' && t.category !== q.category) return false;
   if (q.stage && q.stage !== '全部' && t.stage !== q.stage) return false;
-  if (q.region && q.region !== '全部' && !regionHit((t.region || '') + ' ' + (t.city || '') + ' ' + (t.title || ''), q.region)) return false;
+  if (q.region && q.region !== '全部') {
+    if (Object.prototype.hasOwnProperty.call(AREA_PROVINCES, q.region)) {
+      if (t.area && t.area !== q.region) return false;
+      if (!t.area && inferArea(t.region) !== q.region) return false;
+    } else if (!regionHit((t.region || '') + ' ' + (t.city || '') + ' ' + (t.title || ''), q.region)) {
+      return false;
+    }
+  }
   if (q.source && q.source !== '全部' && t.sourceId !== q.source) return false;
   if (q.dateFrom && (!t.publishDate || t.publishDate < q.dateFrom)) return false;
   if (q.dateTo && (!t.publishDate || t.publishDate > q.dateTo)) return false;
@@ -154,7 +161,34 @@ function sortTenders(list, sort) {
   } else if (sort === 'company') {
     arr.sort((a, b) => (a.companyName || '').localeCompare(b.companyName || '', 'zh'));
   } else {
-    arr.sort((a, b) => String(b.publishDate).localeCompare(String(a.publishDate)));
+    // 按日期降序；同一天内按省份轮转交错，避免单一地区占满首屏（武汉组置后穿插）
+    const byDate = new Map();
+    arr.forEach((t) => {
+      const k = String(t.publishDate || '');
+      if (!byDate.has(k)) byDate.set(k, []);
+      byDate.get(k).push(t);
+    });
+    const keys = Array.from(byDate.keys()).sort((a, b) => b.localeCompare(a));
+    const out = [];
+    for (const k of keys) {
+      const groups = new Map();
+      byDate.get(k).forEach((t) => {
+        const rk = String(t.region || '其他');
+        if (!groups.has(rk)) groups.set(rk, []);
+        groups.get(rk).push(t);
+      });
+      const lists = Array.from(groups.entries());
+      lists.sort((a, b) => (/武汉/.test(a[0]) ? 1 : 0) - (/武汉/.test(b[0]) ? 1 : 0));
+      const queues = lists.map((x) => x[1]);
+      let added = true;
+      while (added) {
+        added = false;
+        for (const q of queues) {
+          if (q.length) { out.push(q.shift()); added = true; }
+        }
+      }
+    }
+    return out;
   }
   return arr;
 }
@@ -577,6 +611,14 @@ async function renderHome() {
         ${SORT.map((s) => `<option value="${s.v}" ${state.sort === s.v ? 'selected' : ''}>${s.label}</option>`).join('')}
       </select>
     </div>
+    ${state.view === 'all' ? `
+      <div class="scope-areas">
+        <span class="scope-areas-tip">覆盖全国 ${Object.keys(DB.provinceCities || {}).length} 个省级地区 · 按大区快速查看：</span>
+        ${['全部', '华东', '华北', '东北', '华中', '华南', '西南', '西北'].map((a) =>
+          `<button class="scope-chip ${(state.region === a || (a === '全部' && state.region === '全部')) ? 'on' : ''}" onclick="pickFilter('region','${a}')" type="button">${a === '全部' ? '全国' : a}</button>`
+        ).join('')}
+      </div>
+    ` : ''}
     <div id="tenderList" class="tender-list"></div>
     <div id="pagination" class="pagination"></div>
   `;
