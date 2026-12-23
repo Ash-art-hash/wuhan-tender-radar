@@ -26,42 +26,40 @@ function exportDataJs() {
 
 function readSnapshot() {
   try {
-    const code = fs.readFileSync(path.join(__dirname, 'data.js'), 'utf8');
-    const m = code.match(/window\.SEED_DATA\s*=\s*(\{[\s\S]*\});/);
-    return m ? JSON.parse(m[1]) : null;
+    const dataPath = path.join(__dirname, 'data.js');
+    const pubPath = path.join(__dirname, 'public', 'data.js');
+    const storePath = path.join(__dirname, 'data', 'store.json');
+    const dataCode = fs.readFileSync(dataPath, 'utf8');
+    const pubCode = fs.readFileSync(pubPath, 'utf8');
+    const storeCode = fs.readFileSync(storePath, 'utf8');
+    const m = dataCode.match(/window\.SEED_DATA\s*=\s*(\{[\s\S]*\});/);
+    if (!m) return null;
+    return { payload: JSON.parse(m[1]), dataPath, dataCode, pubPath, pubCode, storePath, storeCode };
   } catch (e) {
     return null;
   }
 }
 
-function restoreSnapshot(snapshot) {
-  const code = 'window.SEED_DATA = ' + JSON.stringify(snapshot) + ';\n';
-  [path.join(__dirname, 'data.js'), path.join(__dirname, 'public', 'data.js')]
-    .forEach((p) => fs.writeFileSync(p, code, 'utf8'));
-  const storePath = path.join(__dirname, 'data', 'store.json');
-  if (fs.existsSync(storePath)) {
-    try {
-      const st = JSON.parse(fs.readFileSync(storePath, 'utf8'));
-      st.tenders = snapshot.tenders;
-      if (snapshot.companies) st.companies = snapshot.companies;
-      fs.writeFileSync(storePath, JSON.stringify(st, null, 2), 'utf8');
-    } catch (e) {
-      console.error('[wuhan-action] 恢复 store.json 失败', e.message);
-    }
-  }
+function restoreSnapshot(snap) {
+  fs.writeFileSync(snap.dataPath, snap.dataCode, 'utf8');
+  fs.writeFileSync(snap.pubPath, snap.pubCode, 'utf8');
+  fs.writeFileSync(snap.storePath, snap.storeCode, 'utf8');
 }
 
 (async () => {
   console.log('[wuhan-action] 开始抓取 ' + new Date().toISOString());
-  const snapshot = readSnapshot();
-  const prevCount = snapshot && Array.isArray(snapshot.tenders) ? snapshot.tenders.length : 0;
+  const snap = readSnapshot();
+  const prev = snap && Array.isArray(snap.payload.tenders) ? snap.payload.tenders : [];
+  const prevLive = prev.filter((t) => !t.isDemo).length;
   const result = await crawler.runCrawl();
   const s = store.load();
-  const minKeep = Math.max(20, Math.floor(prevCount * 0.6));
-  // 海外 runner 访问武汉政务站点可能全部失败；此时禁止用空数据覆盖已有数据快照
-  if (prevCount > 0 && (result.successCount === 0 || s.tenders.length < minKeep)) {
-    restoreSnapshot(snapshot);
-    console.log('[wuhan-action] 抓取无有效结果（成功源 ' + result.successCount + '，在库 ' + s.tenders.length + '），保留既有数据快照 ' + prevCount + ' 条');
+  const curLive = s.tenders.filter((t) => !t.isDemo).length;
+  const minTotal = Math.max(20, Math.floor(prev.length * 0.6));
+  const minLive = prevLive > 0 ? Math.max(1, Math.floor(prevLive * 0.6)) : 0;
+  // 海外 runner 访问武汉政务站点常失败；实时条目或总量大幅下降时完整还原快照，避免清空站点
+  if (prev.length > 0 && (result.successCount === 0 || s.tenders.length < minTotal || curLive < minLive)) {
+    restoreSnapshot(snap);
+    console.log('[wuhan-action] 抓取无有效结果（成功源 ' + result.successCount + '，在库 ' + s.tenders.length + '，实时 ' + curLive + '），完整保留既有快照 ' + prev.length + ' 条');
     return;
   }
   const out = exportDataJs();
