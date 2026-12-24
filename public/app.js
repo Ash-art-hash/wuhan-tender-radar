@@ -580,6 +580,8 @@ async function renderHome() {
 
   app.innerHTML = `
     <section class="hero">
+      <img class="hero-art" src="assets/wuhan-hero.webp" alt="武汉城市基建主题插画" />
+      <div class="hero-badge"><span class="dot"></span>武汉重点项目实时追踪</div>
       <h1>招标信息追踪</h1>
       <div class="hero-stats">
         <div class="stat"><b>${stats.total}</b><span>条在库信息</span></div>
