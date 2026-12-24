@@ -411,6 +411,84 @@ main { padding-top: 28px; padding-bottom: 60px; }
   .container { padding: 0 18px; }
 }
 
+/* ===== 明暗交替适配层：暗黑电影感 Hero + 暖白编辑感数据区 =====
+   依据：数据密集型列表在暖白底上长时阅读更舒适，同时呼应参考图双章节节奏 */
+:root {
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --surface-2: #f3efe7;
+  --card: #fafaf8;
+  --ink: #0a0a0a;
+  --ink-2: #52525b;
+  --ink-3: #8b8b90;
+  --line: rgba(10, 10, 10, 0.14);
+  --line-strong: rgba(10, 10, 10, 0.28);
+}
+body { background: var(--bg); color: var(--ink); }
+.site-header { background: #0a0a0a; border-bottom: 1px solid rgba(250,248,244,.14); }
+.brand-text strong { color: #fafaf8; }
+.brand-text small { color: #8b8b90; }
+.subscribe-btn { color: #e8562a; border-color: #e8562a; }
+.subscribe-btn:hover { background: #e8562a; color: #0a0a0a; }
+.main-nav { background: #0a0a0a; border-top: 1px solid rgba(250,248,244,.14); }
+.main-nav a { color: #8b8b90; }
+.main-nav a.active { color: #e8562a; }
+.main-nav a:hover { color: #fafaf8; }
+
+/* Hero 保持暗黑电影感 */
+.hero { background: #0a0a0a; border-color: rgba(250,248,244,.14); }
+.hero h1 { color: #fafaf8; }
+.hero p { color: #c4c4c8; }
+.hero-badge, .hero-links a { color: #e8562a; }
+.hero-stats { border-top-color: rgba(250,248,244,.16); }
+.hero-stats .stat { border-right-color: rgba(250,248,244,.16); }
+.hero-stats .stat b { color: #fafaf8; }
+.hero-stats .stat span { color: #9ca3af; }
+
+/* 数据区：暖白底 + 墨黑字 + 细灰线 */
+.searchbar, .filters-dropdown, .dd-menu, .scope-areas,
+.panel, .source-card, .lib-area, .map-figure {
+  background: #ffffff;
+  border-color: var(--line);
+  color: var(--ink);
+}
+.searchbar input { color: var(--ink); }
+.searchbar input::placeholder { color: var(--ink-3); }
+.dd-trigger { background: #fff; border-color: var(--line); color: var(--ink); }
+.dd-trigger:hover { border-color: #e8562a; }
+.dropdown.open .dd-trigger { border-color: #e8562a; box-shadow: none; }
+.dd-opt.sel { background: #e8562a; color: #0a0a0a; }
+.reset-filter { border-color: var(--line); color: var(--ink-2); }
+.list-head .count { color: var(--ink-3); }
+.scope-toggle { border-color: var(--line-strong); color: var(--ink); }
+.scope-toggle.focus { background: #e8562a; border-color: #e8562a; color: #0a0a0a; }
+.sort-select { background: #fff; border-color: var(--line); color: var(--ink); }
+.scope-areas-tip { color: var(--ink-2); }
+.scope-chip { border-color: var(--line); color: var(--ink-2); }
+.scope-chip.on { background: #e8562a; border-color: #e8562a; color: #0a0a0a; }
+.tender-list { border-top-color: var(--line); }
+.tender-card { border-bottom-color: var(--line); }
+.tender-card:hover { background: rgba(232, 86, 42, 0.03); border-bottom-color: #e8562a; }
+.tender-title { color: var(--ink); }
+.tender-company, .tender-meta { color: var(--ink-2); }
+.tag { border-color: var(--line); color: var(--ink-2); }
+.tag.stage.stage-tender, .tag.today-mark { border-color: #e8562a; color: #e8562a; }
+.tag.live { border-color: var(--line-strong); color: var(--ink); }
+.crumb, .loading, .empty { color: var(--ink-3); }
+.panel h2 { color: var(--ink); border-bottom-color: var(--line); }
+.source-card .focus { color: var(--ink-2); }
+.china-map { filter: saturate(0.95) brightness(1); }
+.map-area.sel { filter: brightness(1.12) !important; }
+.board-detail { background: #f3efe7; color: #0a0a0a; border-color: #f3efe7; }
+.board-detail .bd-head b, .board-detail .bd-prov-head,
+.board-detail .lib-city-name, .board-detail .lib-item a { color: #0a0a0a; }
+.board-detail .bd-empty, .board-detail .bd-head span,
+.board-detail .lib-item-meta { color: #5b5b60; }
+.board-detail .tag { border-color: rgba(10,10,10,.2); color: #3f3f46; }
+.board-detail .tag.today-mark { border-color: #e8562a; color: #e8562a; }
+.lib-area-head { background: #fff; border-bottom-color: var(--line); }
+.area-badge { color: #e8562a; }
+
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
