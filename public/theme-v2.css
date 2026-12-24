@@ -1,0 +1,249 @@
+/* Bidly 武汉版 · 主题换肤 v2
+   设计语言：现代 SaaS 精致政务蓝 · 插画融合 + 卡片秩序
+   仅覆盖视觉层，不改动原有 Logo / 软件图标 / 底部导航图标 */
+
+:root {
+  --bg: #f4f7fc;
+  --card: #ffffff;
+  --ink: #0a1628;
+  --ink-2: #5b677c;
+  --ink-3: #94a0b4;
+  --line: #e4ebf5;
+  --brand: #014db2;
+  --brand-2: #001645;
+  --brand-soft: #e8f0ff;
+  --radius: 18px;
+  --shadow: 0 2px 12px rgba(1, 77, 178, 0.05);
+  --shadow-hover: 0 12px 32px rgba(1, 77, 178, 0.13);
+}
+
+/* 页面主题背景：顶部蓝色光晕 + 细网格，全站一眼可见 */
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 90% 420px at 50% -80px, rgba(1, 77, 178, 0.16), transparent 70%),
+    radial-gradient(rgba(1, 77, 178, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 26px 26px;
+  background-attachment: fixed, fixed;
+}
+
+/* 顶栏：4px 品牌渐变线 + 更清晰阴影，Logo 与导航图标完全不动 */
+.site-header {
+  border-top: 4px solid transparent;
+  border-top-image: linear-gradient(90deg, #014db2, #2d8cf0, #00b4d8);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 4px 20px rgba(1, 77, 178, 0.07);
+}
+@supports not (border-top-image: linear-gradient(red, blue)) {
+  .site-header { border-top-color: #014db2; border-top-style: solid; }
+}
+
+main { padding-top: 30px; }
+
+/* Hero：深蓝主视觉 + 右侧完整主题插画 + 渐变融合层 */
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 286px;
+  padding: 36px 44px 38px;
+  border-radius: 30px;
+  color: #fff;
+  background: url('assets/wuhan-hero.webp') right center / auto 100% no-repeat,
+              linear-gradient(112deg, #014db2 0%, #0a3d96 48%, #001645 100%);
+  box-shadow: 0 18px 44px rgba(1, 77, 178, 0.22);
+}
+.hero > * { position: relative; z-index: 2; }
+.hero-art {
+  position: absolute;
+  right: 0; top: 0;
+  height: 100%;
+  width: auto;
+  max-width: 56%;
+  object-fit: cover;
+  object-position: right center;
+  z-index: 0;
+  opacity: 0.96;
+  pointer-events: none;
+}
+/* 左侧渐变融合层，让插画自然融入深蓝背景 */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(90deg, #014db2 0%, rgba(1, 77, 178, 0.96) 38%, rgba(1, 77, 178, 0.55) 62%, transparent 88%);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle 1px at 20px 20px, rgba(255, 255, 255, 0.14) 1px, transparent 1.2px) 0 0 / 32px 32px;
+  -webkit-mask-image: radial-gradient(ellipse at 28% 50%, #000 15%, transparent 70%);
+  mask-image: radial-gradient(ellipse at 28% 50%, #000 15%, transparent 70%);
+}
+.hero h1 {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin: 0 0 10px;
+  text-shadow: 0 2px 14px rgba(0, 22, 69, 0.35);
+}
+.hero p { color: #d6e6ff; font-size: 14px; max-width: 560px; margin: 0; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 5px 13px; border-radius: 999px;
+  background: rgba(16, 185, 129, 0.2);
+  border: 1px solid rgba(16, 185, 129, 0.45);
+  color: #a7f3d0; font-size: 12px; font-weight: 600;
+  margin-bottom: 14px;
+}
+.hero-badge .dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: #34d399; box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.22);
+}
+.hero-links { margin-top: 14px; }
+.hero-links a {
+  display: inline-block; padding: 7px 16px; border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff; font-size: 12.5px; font-weight: 600;
+}
+.hero-links a:hover { background: rgba(255, 255, 255, 0.28); }
+.hero-stats { display: flex; gap: 14px; margin-top: 24px; flex-wrap: wrap; }
+.hero-stats .stat {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px;
+  min-width: 130px; padding: 12px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+.hero-stats .stat b { font-size: 23px; line-height: 1.2; color: #fff; font-weight: 800; }
+.hero-stats .stat span { font-size: 12px; color: #e3eeff; }
+.hero-stats a.stat-link:hover { background: rgba(255, 255, 255, 0.24); }
+
+/* 筛选区收进整块白色卡片，形成明显的界面层次 */
+.searchbar {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px 16px 0 0;
+  margin: 22px 0 0;
+  padding: 10px 12px 10px 22px;
+  height: 58px;
+  box-shadow: none;
+  border-bottom: none;
+}
+.filters-dropdown {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-top: 1px solid #f0f4fa;
+  border-radius: 0 0 16px 16px;
+  padding: 14px 22px 16px;
+  margin: 0 0 22px;
+  box-shadow: var(--shadow);
+}
+.dd-trigger {
+  border-radius: 12px;
+  border-color: #e2eaf6;
+  background: #f8fbff;
+  box-shadow: none;
+  padding: 9px 15px;
+}
+.dd-trigger:hover { background: #eef4ff; border-color: #b9d2f5; }
+.reset-filter {
+  border-radius: 12px;
+  background: #f1f5fb;
+  color: var(--ink-2);
+  padding: 9px 16px;
+}
+
+/* 结果统计与视角切换 */
+.list-head { margin-bottom: 14px; }
+.scope-toggle {
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 13px;
+  box-shadow: var(--shadow);
+}
+.scope-toggle.focus { background: var(--brand); color: #fff; box-shadow: 0 4px 14px rgba(1, 77, 178, 0.25); }
+.sort-select { border-radius: 10px; border-color: #dfe8f5; background: #fff; padding: 7px 12px; }
+.scope-areas {
+  border-radius: 14px;
+  background: linear-gradient(90deg, #e8f0ff, #f4f8ff);
+  border: 1px solid #d6e5fb;
+}
+.scope-chip { border-radius: 10px; }
+.scope-chip.on { box-shadow: 0 3px 10px rgba(1, 77, 178, 0.22); }
+
+/* 招标卡片：左侧分类色条 + 明显阴影与留白 */
+.tender-list { gap: 14px; }
+.tender-card {
+  position: relative; overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 24px 20px 28px;
+  box-shadow: var(--shadow);
+}
+.tender-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px;
+  background: linear-gradient(180deg, #014db2, #38bdf8);
+}
+.tender-card:hover {
+  border-color: #b9d2f5;
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+.tender-title { font-size: 17px; font-weight: 700; }
+.tender-budget {
+  color: var(--brand);
+  background: var(--brand-soft);
+  padding: 2px 9px;
+  border-radius: 7px;
+  font-size: 12.5px;
+}
+.tag { border-radius: 7px; font-weight: 600; padding: 3px 10px; }
+.tag.stage { background: #e8f0ff; color: var(--brand); }
+.tag.stage.stage-award { background: #e6f7f0; color: #047857; }
+.tag.cat { background: #f0f5ff; color: #1d4ed8; }
+.tag.src { background: #f3f6fb; color: #64748b; }
+.tag.today-mark { background: #fef3c7; color: #b45309; }
+.tag.demo { background: #f1f5f9; color: #64748b; }
+
+/* 信息库 / 数据源 / 详情卡片统一圆角与投影 */
+.panel, .source-card, .lib-area, .board-detail, .map-figure {
+  border-radius: 18px;
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+.map-figure {
+  background: linear-gradient(180deg, #f2f7ff, #fff);
+  border-color: #dbe7fa;
+}
+.board-detail { background: #f8fbff; }
+.source-card { transition: 0.18s; }
+.source-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); border-color: #b9d2f5; }
+.lib-toolbar-view .tabs button.on {
+  background: var(--brand); color: #fff; border-radius: 10px;
+}
+
+/* 页脚与底部导航：图标不动，仅加轻微层次 */
+.main-nav {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 -4px 22px rgba(1, 77, 178, 0.09);
+}
+.main-nav a.active { background: var(--brand-soft); color: var(--brand); }
+
+@media (max-width: 760px) {
+  .hero { padding: 26px 22px 28px; border-radius: 22px; min-height: 236px; }
+  .hero h1 { font-size: 25px; }
+  .hero-art { max-width: 68%; opacity: 0.65; }
+  .hero::after { background: linear-gradient(90deg, #014db2 0%, rgba(1,77,178,.9) 55%, rgba(1,77,178,.35) 100%); }
+  .searchbar { border-radius: 14px 14px 0 0; padding-left: 14px; }
+  .filters-dropdown { border-radius: 0 0 14px 14px; padding: 12px 14px; }
+}
