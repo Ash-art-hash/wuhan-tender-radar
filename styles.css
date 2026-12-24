@@ -95,10 +95,10 @@ main { min-height: 60vh; padding-top: 26px; padding-bottom: 48px; }
   position: relative; overflow: hidden;
   border-radius: 36px;
   padding: 36px 44px 38px;
-  min-height: 248px;
+  min-height: 280px;
   color: #fff;
-  background: url('assets/wuhan-hero.webp') center center / cover no-repeat,
-              linear-gradient(120deg, #014db2, #001645);
+  background: url('assets/wuhan-hero.webp') right center / auto 100% no-repeat,
+              linear-gradient(105deg, #014db2 0%, #001645 72%);
   box-shadow: 0 12px 32px rgba(1, 77, 178, 0.18);
 }
 .hero::before {
